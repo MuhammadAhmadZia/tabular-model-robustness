@@ -1,0 +1,39 @@
+{
+  "budget": 10,
+  "features": {
+    "requests_per_min": {
+      "min": 0,
+      "direction": "decrease",
+      "cost": 0.05
+    },
+    "session_seconds": {
+      "min": 0,
+      "direction": "increase",
+      "cost": 0.002
+    },
+    "mouse_events": {
+      "min": 0,
+      "direction": "increase",
+      "integer": true,
+      "cost": 0.05
+    },
+    "pages_per_session": {
+      "min": 1,
+      "direction": "decrease",
+      "integer": true,
+      "cost": 0.1
+    },
+    "distinct_ips_24h": {
+      "min": 1,
+      "direction": "decrease",
+      "integer": true,
+      "cost": 3
+    },
+    "account_age_days": {
+      "mutable": false
+    },
+    "failed_logins": {
+      "mutable": false
+    }
+  }
+}
