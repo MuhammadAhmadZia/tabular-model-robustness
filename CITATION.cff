@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+title: "tabular-model-robustness: How cheaply can an attacker get past your fraud or bot model?"
+version: 0.1.0
+date-released: "2026-12-17"
+license: MIT
+type: software
+authors:
+  - family-names: Zia
+    given-names: Muhammad Ahmad
+    affiliation: "Department of Computer Science & IT, The University of Lahore"
+    orcid: "https://orcid.org/0000-0002-3208-6246"
+    website: "https://www.ahmadzia.com"
+repository-code: "https://github.com/MuhammadAhmadZia/tabular-model-robustness"
+url: "https://www.ahmadzia.com/tools/tabular-model-robustness"
+keywords:
+  - adversarial attacks tabular data
+  - fraud model robustness
+  - xgboost adversarial
+  - model evasion
